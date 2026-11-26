@@ -76,6 +76,7 @@
     rclone
     dnsutils
     volumeicon
+    unzip
   ];
 
   # other programs
