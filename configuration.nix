@@ -75,7 +75,6 @@
     age
     rclone
     dnsutils
-    steam
     volumeicon
   ];
 
@@ -109,5 +108,7 @@
     enable = true;
     setSocketVariable = true;
   };
+
+  programs.steam.enable = true;
 }
 
