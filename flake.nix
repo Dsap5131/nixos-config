@@ -4,10 +4,6 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     claude-code.url = "github:sadjow/claude-code-nix";
-    claude-swap-src = {
-        url = "github:realiti4/claude-swap";
-        flake = false;
-    };
 
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
@@ -17,10 +13,9 @@
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
   };
 
-  outputs = { self, nixpkgs, home-manager, nixos-hardware, claude-code, claude-swap-src, ... }@inputs: {
+  outputs = { self, nixpkgs, home-manager, nixos-hardware, claude-code, ... }@inputs: {
     nixosConfigurations.fw16 = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
-      specialArgs = { inherit claude-swap-src; };
       modules = [
         ({ pkgs, ...}: {
           nixpkgs.overlays = [ claude-code.overlays.default ];

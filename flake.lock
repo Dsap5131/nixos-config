@@ -19,22 +19,6 @@
         "type": "github"
       }
     },
-    "claude-swap-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795974391,
-        "narHash": "sha256-+DDgCpzYy4ZFxY9VkObrOZjM3zU1I+KYmSCdoTciE8o=",
-        "owner": "realiti4",
-        "repo": "claude-swap",
-        "rev": "af3e16bf3554b3dc0c0c43159e1ff922d12382e0",
-        "type": "github"
-      },
-      "original": {
-        "owner": "realiti4",
-        "repo": "claude-swap",
-        "type": "github"
-      }
-    },
     "flake-utils": {
       "inputs": {
         "systems": "systems"
@@ -141,7 +125,6 @@
     "root": {
       "inputs": {
         "claude-code": "claude-code",
-        "claude-swap-src": "claude-swap-src",
         "home-manager": "home-manager",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_3"
