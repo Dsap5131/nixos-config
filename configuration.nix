@@ -77,6 +77,7 @@
     dnsutils
     volumeicon
     unzip
+    uv
   ];
 
   # other programs
